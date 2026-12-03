@@ -1,6 +1,6 @@
 {
     "name": "afeefa/package-manager",
-    "version": "0.0.45",
+    "version": "0.0.46",
     "type": "library",
     "description": "Manage package versions and releases",
     "license": "MIT",
